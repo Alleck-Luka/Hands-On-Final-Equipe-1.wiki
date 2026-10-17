@@ -22,6 +22,7 @@ Consiste na implementação de um **HAL de LoRa** para o Android (AOSP 14, produ
 - Kernel do emulador recompilado (`kernel_recompilado/bzImage`) e o módulo `loracomm.ko`;
 - (Opcional) um segundo nó LoRa para validar a troca de mensagens.
 - [Board Figma](https://www.figma.com/board/xq28UoX4sbdm6674I8hIIa/Hands-on-DevTITANS?node-id=0-1&t=7G43BBj8pZBM9fgl-1)
+- [Apresentação - Fase intermediária](https://docs.google.com/presentation/d/1XA-FbWcSzlT4mGFMXM8zReuM3Wv4x5qjV_vX4SVnap4/edit?slide=id.p10#slide=id.p10)
 
 ---
 
