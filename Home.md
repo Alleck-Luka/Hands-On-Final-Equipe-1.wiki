@@ -15,6 +15,17 @@ Consiste na implementação de um **HAL de LoRa** para o Android (AOSP 14, produ
 
 ---
 
+## Recursos
+
+- AOSP (Android 14) + emulador `x86_64` (produto `devtitans_lora-eng`);
+- ESP32 + rádio LoRa **E32** + chip USB **CP2102** (`10c4:ea60`);
+- Kernel do emulador recompilado (`kernel_recompilado/bzImage`) e o módulo `loracomm.ko`;
+- (Opcional) um segundo nó LoRa para validar a troca de mensagens.
+
+Board Figma: https://www.figma.com/board/xq28UoX4sbdm6674I8hIIa/Hands-on-DevTITANS?node-id=0-1&t=7G43BBj8pZBM9fgl-1
+
+---
+
 ## Estrutura do Repositório
 
 - [1. Caso de uso](https://github.com/Alleck-Luka/Hands-On-Final-Equipe-1/wiki/1.-Caso-de-uso)
