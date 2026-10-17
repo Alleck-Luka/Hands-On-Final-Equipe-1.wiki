@@ -1,5 +1,3 @@
-# Welcome to the DevTITANS 09 - HandsOn Final - Equipe 01 wiki!
-
 ## Hands-On Final da Equipe 01
 
 Consiste na implementação de um **HAL de LoRa** para o Android (AOSP 14, produto `devtitans_lora`), indo do kernel (driver USB) até o aplicatvo. O sistema permite **enviar e receber mensagens via rádio LoRa** e **trocar a senha (key)** do dispositivo, passando por driver Linux, biblioteca C++, HAL AIDL, Manager Java e firmware ESP32.
