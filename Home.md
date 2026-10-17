@@ -4,6 +4,17 @@ Consiste na implementação de um **HAL de LoRa** para o Android (AOSP 14, produ
 
 ---
 
+### A Equipe 01
+
+- **Alberth Viana:** Programador Firmware (ESP32)
+- **Alleck dos Santos:** Desenvolvedor AOSP
+- **André França:** Desenvolvedor AOSP
+- **Leandro Henrique:** Portar o Android
+- **Luiz Pablo:** Portar o Android
+- **Yago Campos:** Programador Firmware (ESP32)
+
+---
+
 ## Estrutura do Repositório
 
 - [1. Caso de uso](https://github.com/Alleck-Luka/Hands-On-Final-Equipe-1/wiki/1.-Caso-de-uso)
